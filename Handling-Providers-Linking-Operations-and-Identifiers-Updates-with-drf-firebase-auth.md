@@ -30,5 +30,7 @@ As shown in the diagram because the Facebook had an email identifier and was lin
 ## Solution to handle all providers linking operations and identifiers update
 ***
 
-In order to give a correct solution for the problem we must change the behavior of Step 6 in the diagram shown in the Data Flow section, in order to avoid the error in Step 7. We must SELECT the User based on his Firebase ID, not his email. This is because the Firebase ID is immutable in both the Firebase Users Table and in the User model, it is also a unique ID. While the identifier is immutable, it can have more than one value; eg. it can be represented as an array containing an email and a phone number).
+In order to give a correct solution for the problem we must change the behavior of Step 6 in the diagram shown in the Data Flow section, in order to avoid the error in Step 7. We must SELECT the User based on his Firebase ID, not his email. This is because the Firebase ID is immutable in both the Firebase Users Table and in the User model, it is also a unique ID. While the identifier is immutable, it can have more than one value; eg. it can be represented as an array containing an email and a phone number). The following diagram show case that the modification we've made are in Step 6:
+
+![](https://scontent.forn3-2.fna.fbcdn.net/v/t1.15752-9/222169050_796607881004833_5170772469753736061_n.png?_nc_cat=110&ccb=1-3&_nc_sid=ae9488&_nc_eui2=AeEVB4ZYUr1LdnjlVIHtvyySb9G6hFeVbNdv0bqEV5Vs14AYptkuEptOzho6lVRS1xlRNMNuclyZ_0Xk7_qPm9Qm&_nc_ohc=_XJBKJUn9KEAX9lnbVN&_nc_ht=scontent.forn3-2.fna&oh=ee56c661d2bfd53b7bbe6525c193ac12&oe=6121E2EA)
 
