@@ -34,3 +34,6 @@ In order to give a correct solution for the problem we must change the behavior 
 
 ![](https://scontent.forn3-2.fna.fbcdn.net/v/t1.15752-9/222169050_796607881004833_5170772469753736061_n.png?_nc_cat=110&ccb=1-3&_nc_sid=ae9488&_nc_eui2=AeEVB4ZYUr1LdnjlVIHtvyySb9G6hFeVbNdv0bqEV5Vs14AYptkuEptOzho6lVRS1xlRNMNuclyZ_0Xk7_qPm9Qm&_nc_ohc=_XJBKJUn9KEAX9lnbVN&_nc_ht=scontent.forn3-2.fna&oh=ee56c661d2bfd53b7bbe6525c193ac12&oe=6121E2EA)
 
+## Removing `FIREBASE_USERNAME_MAPPING_FUNC` Different Functions
+
+In order for this new version to work successfully, the username must be filled with the Firebase ID. This means that the only function that would work is `map_firebase_uid_to_username`, which is the default function. All other functions are going to be deleted in order to avoid ambiguity and any error. `FIREBASE_USERNAME_MAPPING_FUNC` would also not be needed to be declared in the `project.setting` file.
