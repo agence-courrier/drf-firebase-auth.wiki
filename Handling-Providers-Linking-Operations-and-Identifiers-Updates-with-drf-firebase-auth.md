@@ -19,7 +19,7 @@ For each HTTP request from the client front-end to the back-end, the above proce
 ## The Problem with drf-firebases-auth
 ***
 
-If the email has been updated through an account linking; then, in STEP 6 on the diagram the SELECT statement will not find a User with the newly updated email that was returned as a result of the decoded token. This will result us to go to step 7; inserting a Firebase ID into the username field in User model. But, the [username field is set to unique](https://github.com/django/django/blob/00ea883ef56fb5e092cbe4a6f7ff2e7470886ac4/django/contrib/auth/models.py#L333) and this won't let us insert the same username since we are using the same account, this would result in a `UNIQUE constraint` error.
+If the email has been updated through an account linking; then, in STEP 6 on the diagram the SELECT statement will not find a User with the newly updated email that was returned as a result of the decoded token. This will result us to go to step 7; inserting a Firebase ID into the username field in User model. But, the [username field is set to unique](https://github.com/django/django/blob/00ea883ef56fb5e092cbe4a6f7ff2e7470886ac4/django/contrib/auth/models.py#L333) and this won't let us insert the same username since we are using the same account, this would result in a SQL `UNIQUE constraint` error. In other words, the error occurs in Step 7.
 
 This means that some account linking operation that are performed would definitely result in such error. The following diagram explains in which condition this error would occur:
 
@@ -30,5 +30,5 @@ As shown in the diagram because the Facebook had an email identifier and was lin
 ## Solution to handle all providers linking operations and identifiers update
 ***
 
-In order to give a correct solution for the problem we must change the behavior of Step 6 in the diagram shown in the Data Flow section. We must SELECT the User based on his Firebase ID, not his email. This is because the Firebase ID is immutable in both the Firebase Users Table and in the User model, it is also a unique ID. While the identifier is immutable, it can have more than one value; eg. it can be represented as an array containing an email and a phone number).
+In order to give a correct solution for the problem we must change the behavior of Step 6 in the diagram shown in the Data Flow section, in order to avoid the error in Step 7. We must SELECT the User based on his Firebase ID, not his email. This is because the Firebase ID is immutable in both the Firebase Users Table and in the User model, it is also a unique ID. While the identifier is immutable, it can have more than one value; eg. it can be represented as an array containing an email and a phone number).
 
