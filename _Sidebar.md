@@ -26,4 +26,8 @@ Solution to handle all providers linking operations and identifiers update
 Removing Control over FIREBASE_USERNAME_MAPPING_FUNC Variable
 </a>
 </ol>
+<li><a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Identifier-Mapping-on-User.email">Identifier Mapping on User.email</a>
+<ol type="i">
+<li><a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Identifier-Mapping-on-User.email#introduction">Introduction</a>
+</ol>
 </ol>
