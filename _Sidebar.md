@@ -1,14 +1,29 @@
-<ol type="I">
-<li>[Handling Providers Linking Operations and Identifiers Updates with drf firebase auth](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth)
-<ol type="I">
-    <li> [Introduction](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#introduction)
+<ol>
+<li><a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth">Handling Providers Linking Operations and Identifiers Updates with drf firebase auth</a>
+<ol type="i">
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#introduction">
+Introduction
+</a>
 
-    <li> [Data Flow of drf-firebase-auth](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#data-flow-of-drf-firebase-auth)
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#data-flow-of-drf-firebase-auth">
+Data Flow of <code>drf-firebase-auth</code>
+</a>
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#the-problem-with-drf-firebases-auth">
+The Problem with <code>drf-firebases-auth</code> old version
+</a>
 
-    * [The Problem with drf-firebases-auth old version](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#the-problem-with-drf-firebases-auth)
 
-    * [Solution to handle all providers linking operations and identifiers update](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#solution-to-handle-all-providers-linking-operations-and-identifiers-update)
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#solution-to-handle-all-providers-linking-operations-and-identifiers-update">
+Solution to handle all providers linking operations and identifiers update
+</a>
 
-    * [Removing Control over FIREBASE_USERNAME_MAPPING_FUNC Variable](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#removing-control-over-firebase_username_mapping_func-variable)
-
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#removing-control-over-firebase_username_mapping_func-variable">
+Removing Control over FIREBASE_USERNAME_MAPPING_FUNC Variable
+</a>
+</ol>
 </ol>
