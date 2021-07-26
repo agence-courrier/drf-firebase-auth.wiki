@@ -1,0 +1,1 @@
+![](https://firebase.google.com/downloads/brand-guidelines/PNG/logo-built_black.png)
