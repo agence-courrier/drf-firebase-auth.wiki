@@ -1,5 +1,5 @@
 <ol type="I">
-<li>1. **[Handling Providers Linking Operations and Identifiers Updates with drf firebase auth](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth)**
+<li>[Handling Providers Linking Operations and Identifiers Updates with drf firebase auth](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth)
 <ol type="I">
     <li> [Introduction](https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth#introduction)
 
