@@ -1,4 +1,4 @@
-<ol>
+<ol type="I">
 <li><a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Handling-Providers-Linking-Operations-and-Identifiers-Updates-with-drf-firebase-auth">Handling Providers Linking Operations and Identifiers Updates with drf firebase auth</a>
 <ol type="i">
 <li>
