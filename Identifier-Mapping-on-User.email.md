@@ -11,4 +11,18 @@ In the original repository of `drf-firebase-auth`, only emails were mapped from 
 ## Mapping Phone Numbers into the Email Field
 ***
 
+The <a href="https://github.com/django/django/blob/1cba3207867fb168788ad6120770d0398b6b2807/django/contrib/auth/models.py#L342">email field</a> in the User model is supposed to accept emails, otherwise it's blank per default. If we look at the code in `utils.py` on drf-firebase-auth, we can see that the function accepts a Firebase User object and then returns an email, if the user has no email, then the email of his provider; such as Facebook, would be returned. As follows:
 
+```python
+def get_firebase_user_email(firebase_user: auth.UserRecord) -> str:
+    try:
+        return (
+            firebase_user.email
+            if firebase_user.email
+            else firebase_user.provider_data[0].email
+        )
+    except Exception as e:
+        raise Exception(e)
+```
+
+But Firebase can also be opened using only a phone number, and Facebook can also be opened with a phone number. We have scaled drf-firebase-auth to handle all of these.
