@@ -39,7 +39,10 @@ Identifiers are mapped in Email Field
 Mapping Phone Numbers into the Email Field
 </a>
 </ol>
-<li>How is Account Deletion Handled?
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/How-is-Account-Deletion-Handled%3F">
+How is Account Deletion Handled?
+</a>
 <ol type="i">
 <li><a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/How-is-Account-Deletion-Handled%3F#introduction">
 Introduction
