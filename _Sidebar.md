@@ -30,6 +30,14 @@ Removing Control over FIREBASE_USERNAME_MAPPING_FUNC Variable
 <li><a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Identifier-Mapping-on-User.email">Identifier Mapping on User.email</a>
 <ol type="i">
 <li><a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Identifier-Mapping-on-User.email#introduction">Introduction</a>
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Identifier-Mapping-on-User.email#identifiers-are-mapped-in-email-field">
+Identifiers are mapped in Email Field
+</a>
+<li>
+<a href="https://github.com/agence-courrier/drf-firebase-auth/wiki/Identifier-Mapping-on-User.email#mapping-phone-numbers-into-the-email-field">
+Mapping Phone Numbers into the Email Field
+</a>
 </ol>
 
 </ol>
